@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Field Quiz — Birds of Telangana</title>
+    <meta
+      name="description"
+      content="Test your recognition of Telangana birds across wetlands, woodlands, urban gardens, and rocky grasslands."
+    />
+    <meta property="og:title" content="Field Quiz — Birds of Telangana" />
+    <meta
+      property="og:description"
+      content="Interactive field identification quiz featuring Telangana bird plates, clues, and call notes."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body data-page="quiz">
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="index.html" class="brand-mark">Birds of Telangana</a>
+
+        <nav class="primary-nav" aria-label="Primary">
+          <a href="index.html" class="nav-link">Home</a>
+          <a href="species.html" class="nav-link">Species</a>
+          <a href="quiz.html" class="nav-link" aria-current="page">Field Quiz</a>
+          <a href="about.html" class="nav-link">About</a>
+        </nav>
+
+        <div class="header-actions">
+          <a href="species.html" class="btn btn-secondary header-cta-desktop">Browse Species</a>
+          <button
+            type="button"
+            id="nav-toggle"
+            class="nav-toggle"
+            aria-label="Toggle navigation menu"
+            aria-expanded="false"
+            aria-controls="mobile-nav"
+          >
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+              <line x1="4" y1="7" x2="20" y2="7"></line>
+              <line x1="4" y1="12" x2="20" y2="12"></line>
+              <line x1="4" y1="17" x2="20" y2="17"></line>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile">
+        <ul class="mobile-nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="species.html">Species</a></li>
+          <li><a href="quiz.html" aria-current="page">Field Quiz</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="main-content">
+      <section class="page-banner">
+        <div class="container">
+          <p class="kicker">
+            <span>Practice Desk</span>
+            <span class="sep" aria-hidden="true">·</span>
+            <span>Visual &amp; Habitat Identification</span>
+          </p>
+          <h1 class="page-title">Field identification quiz</h1>
+          <p class="lead">
+            Sharpen your eye before your next morning walk. Identify unlabelled plates using plumage
+            patterns, Telugu nicknames, and field-call notes.
+          </p>
+        </div>
+      </section>
+
+      <section class="quiz-workspace">
+        <div class="container" id="quiz-root" aria-live="polite">
+          <div class="quiz-setup">
+            <p class="lead">Loading quiz plates…</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-top">
+          <span class="footer-brand">Birds of Telangana</span>
+          <nav class="footer-links" aria-label="Footer">
+            <a href="index.html">Home</a>
+            <a href="species.html">Species</a>
+            <a href="quiz.html">Field Quiz</a>
+            <a href="about.html">About</a>
+          </nav>
+        </div>
+        <div class="footer-credit-band">
+          <span class="footer-credit-item">CMR School, Kundapally</span>
+          <span class="footer-credit-sep" aria-hidden="true">·</span>
+          <span class="footer-credit-item"><a href="https://oroindia.com" target="_blank" rel="noopener noreferrer">Powered by Oroindia.com</a></span>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

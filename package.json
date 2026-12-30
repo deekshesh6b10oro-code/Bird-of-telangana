@@ -1,0 +1,11 @@
+{
+  "name": "birds-of-telangana",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "python3 -m http.server ${PORT:-3000} --bind 0.0.0.0",
+    "start": "python3 -m http.server ${PORT:-3000} --bind 0.0.0.0",
+    "build": "rm -rf dist && mkdir -p dist/assets/images && cp index.html species.html quiz.html about.html style.css script.js dist/ && cp assets/images/* dist/assets/images/",
+    "lint": "node --check script.js"
+  }
+}

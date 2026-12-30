@@ -1,0 +1,375 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Birds of Telangana — Field Guide &amp; Species Atlas</title>
+    <meta
+      name="description"
+      content="A hand-crafted static field guide to the birds, habitats, and seasonal sightings of Telangana. Equally credited to CMR School, Kundapally and Powered by Oroindia.com."
+    />
+    <meta property="og:title" content="Birds of Telangana — Field Guide &amp; Species Atlas" />
+    <meta
+      property="og:description"
+      content="Explore 12 Telangana bird plates with Telugu names, habitat filters, seasonal bars, and an interactive identification quiz."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body data-page="home">
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="index.html" class="brand-mark">Birds of Telangana</a>
+
+        <nav class="primary-nav" aria-label="Primary">
+          <a href="index.html" class="nav-link" aria-current="page">Home</a>
+          <a href="species.html" class="nav-link">Species</a>
+          <a href="quiz.html" class="nav-link">Field Quiz</a>
+          <a href="about.html" class="nav-link">About</a>
+        </nav>
+
+        <div class="header-actions">
+          <a href="quiz.html" class="btn btn-primary header-cta-desktop">Start Quiz</a>
+          <button
+            type="button"
+            id="nav-toggle"
+            class="nav-toggle"
+            aria-label="Toggle navigation menu"
+            aria-expanded="false"
+            aria-controls="mobile-nav"
+          >
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+              <line x1="4" y1="7" x2="20" y2="7"></line>
+              <line x1="4" y1="12" x2="20" y2="12"></line>
+              <line x1="4" y1="17" x2="20" y2="17"></line>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile">
+        <ul class="mobile-nav-list">
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="species.html">Species</a></li>
+          <li><a href="quiz.html">Field Quiz</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="main-content">
+      <!-- Hero Frontispiece -->
+      <section class="hero-section">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="kicker">
+              <span>Deccan Plateau Field Guide</span>
+              <span class="sep" aria-hidden="true">·</span>
+              <span>Telangana Avifauna</span>
+            </p>
+            <h1 class="display-title">Birds of Telangana</h1>
+            <p class="lead">
+              An illustrated field guide to the state bird, wetland migrants, woodland singers, and
+              everyday garden species recorded across Hyderabad lakes, Deccan scrub hills, and forest
+              sanctuaries.
+            </p>
+            <div class="hero-actions">
+              <a href="species.html" class="btn btn-primary">Explore Species Guide</a>
+              <a href="quiz.html" class="btn btn-secondary">Take Identification Quiz</a>
+            </div>
+            <div class="equal-credit-inline" aria-label="Project credits">
+              <span class="credit-party">CMR School, Kundapally</span>
+              <span class="credit-divider" aria-hidden="true">·</span>
+              <span class="credit-party"><a href="https://oroindia.com" target="_blank" rel="noopener noreferrer">Powered by Oroindia.com</a></span>
+            </div>
+          </div>
+
+          <div class="hero-plate">
+            <div
+              class="plate-frame"
+              id="hero-plate-trigger"
+              role="button"
+              tabindex="0"
+              aria-label="Open full field plate for Indian Roller (Pala Pitta)"
+              onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();this.click();}"
+            >
+              <div class="plate-media">
+                <img
+                  src="assets/images/indian-roller.jpg"
+                  alt="Indian Roller (Pala Pitta) perched on a dry acacia twig in Telangana"
+                />
+              </div>
+              <div class="plate-caption">
+                <span><strong>Plate 01 · Indian Roller</strong> <span class="telugu-name">పాలపిట్ట</span> — State Bird</span>
+                <span>Open field notes &rarr;</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Full-width Field Summary Strip -->
+      <section class="summary-strip" aria-label="Guide overview">
+        <div class="container summary-grid">
+          <div class="summary-item">
+            <p class="summary-value tabular">12</p>
+            <p class="summary-label">Illustrated species plates</p>
+          </div>
+          <div class="summary-item">
+            <p class="summary-value tabular">4</p>
+            <p class="summary-label">Telangana habitat zones</p>
+          </div>
+          <div class="summary-item">
+            <p class="summary-value tabular">Oct–Mar</p>
+            <p class="summary-label">Peak wetland migration window</p>
+          </div>
+          <div class="summary-item">
+            <p class="summary-value tabular" id="home-sighted-count">0 of 12</p>
+            <p class="summary-label">Marked in your field log</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Interactive Habitat Atlas Band -->
+      <section class="section">
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <h2 class="section-heading">Browse by Telangana habitat</h2>
+              <p class="section-sub">
+                From shallow irrigation tanks to shaded granite scrub, jump straight into filtered
+                plates for each ecosystem.
+              </p>
+            </div>
+            <a href="species.html" class="btn btn-quiet">View all 12 plates</a>
+          </div>
+
+          <div class="habitat-grid">
+            <a href="species.html?habitat=wetlands" class="habitat-card">
+              <div class="habitat-card-top">
+                <svg class="habitat-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M6 31c4-2 8 2 12 0s8 2 12 0 8 2 12 0"></path>
+                  <path d="M10 38c4-1.5 8 1.5 12 0s8 1.5 12 0"></path>
+                  <path d="M22 28l-2-10c0-3 3-6 7-5 2 .5 3 2 2 4"></path>
+                  <path d="M29 14l7 2"></path>
+                  <path d="M20 28l-3 3M24 28l1 3"></path>
+                </svg>
+                <h3>Wetlands &amp; Lakes</h3>
+                <p>Reed beds, shallow bunds, and open tanks hosting storks, pelicans, and long-legged waders.</p>
+              </div>
+              <div class="habitat-meta">
+                <span>Ameenpur · Manjeera</span>
+                <span aria-hidden="true">&rarr;</span>
+              </div>
+            </a>
+
+            <a href="species.html?habitat=woodland" class="habitat-card">
+              <div class="habitat-card-top">
+                <svg class="habitat-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M24 40V18"></path>
+                  <path d="M24 28l-8-6M24 24l8-6"></path>
+                  <path d="M12 24a12 12 0 0 1 24 0c0 5-4 9-12 9s-12-4-12-9z"></path>
+                  <path d="M10 40h28"></path>
+                </svg>
+                <h3>Woodland &amp; Scrub</h3>
+                <p>Dry deciduous groves and damp leaf-litter ravines alive with flycatchers, pittas, and peafowl.</p>
+              </div>
+              <div class="habitat-meta">
+                <span>KBR Park · Kawal</span>
+                <span aria-hidden="true">&rarr;</span>
+              </div>
+            </a>
+
+            <a href="species.html?habitat=urban" class="habitat-card">
+              <div class="habitat-card-top">
+                <svg class="habitat-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M8 40h32"></path>
+                  <path d="M14 40V22l10-8 10 8v18"></path>
+                  <path d="M21 40v-9h6v9"></path>
+                  <path d="M35 15c2-4 6-4 7-1-2 2-5 2-7 1z"></path>
+                </svg>
+                <h3>Urban &amp; Gardens</h3>
+                <p>Schoolyards, avenue banyans, and flowering hedges favoured by bee-eaters, parakeets, and sunbirds.</p>
+              </div>
+              <div class="habitat-meta">
+                <span>Campuses · Parks</span>
+                <span aria-hidden="true">&rarr;</span>
+              </div>
+            </a>
+
+            <a href="species.html?habitat=grasslands" class="habitat-card">
+              <div class="habitat-card-top">
+                <svg class="habitat-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M6 34l10-12 8 8 10-14 8 18"></path>
+                  <path d="M6 40h36"></path>
+                  <circle cx="34" cy="11" r="3"></circle>
+                </svg>
+                <h3>Grasslands &amp; Hills</h3>
+                <p>Granite outcrops, dry pastures, and field wires watched by rollers, drongos, and lapwings.</p>
+              </div>
+              <div class="habitat-meta">
+                <span>Deccan Outcrops</span>
+                <span aria-hidden="true">&rarr;</span>
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Curated Featured Plates (3-Tier Editorial Salience) -->
+      <section class="section section-alt">
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <h2 class="section-heading">Featured field plates</h2>
+              <p class="section-sub">
+                Select any plate to inspect key field marks, voice descriptions, Telugu names, and a
+                12-month Telangana sighting calendar.
+              </p>
+            </div>
+            <a href="species.html" class="btn btn-quiet">Open full catalogue</a>
+          </div>
+
+          <div class="featured-grid">
+            <button type="button" class="featured-lead-card" data-open-species="painted-stork">
+              <div class="plate-media">
+                <img
+                  src="assets/images/painted-stork.jpg"
+                  alt="Painted Stork wading through calm reed-lined Telangana lake water"
+                />
+              </div>
+              <div class="featured-lead-body">
+                <p class="card-kicker">
+                  <span class="tabular">Plate 02</span>
+                  <span class="sep" aria-hidden="true">·</span>
+                  <span>Wetlands &amp; Lakes</span>
+                  <span class="sep" aria-hidden="true">·</span>
+                  <span class="status-nt">Near Threatened</span>
+                </p>
+                <h3 class="card-title">Painted Stork — <span class="telugu-name">రంగుల కొంగ</span></h3>
+                <p class="card-desc">
+                  Sweeping shallow morning margins at Ameenpur and Manjeera with a half-open golden
+                  bill, showing crisp black wing bars and rosy-pink tertial plumes.
+                </p>
+              </div>
+            </button>
+
+            <div class="featured-secondary">
+              <button type="button" class="featured-side-card" data-open-species="paradise-flycatcher">
+                <div class="featured-side-media">
+                  <img
+                    src="assets/images/paradise-flycatcher.jpg"
+                    alt="Male white morph Indian Paradise Flycatcher perched on a woodland branch"
+                  />
+                </div>
+                <div class="featured-side-body">
+                  <p class="card-kicker">
+                    <span class="tabular">Plate 03</span>
+                    <span class="sep" aria-hidden="true">·</span>
+                    <span>Woodland</span>
+                  </p>
+                  <h3 class="card-title">Indian Paradise Flycatcher</h3>
+                  <p class="card-desc">
+                    White ribbon tail feathers drifting through shaded KBR Park trails and Amrabad
+                    ravines.
+                  </p>
+                </div>
+              </button>
+
+              <button type="button" class="featured-side-card" data-open-species="indian-pitta">
+                <div class="featured-side-media">
+                  <img
+                    src="assets/images/indian-pitta.jpg"
+                    alt="Indian Pitta standing on mossy forest floor during monsoon"
+                  />
+                </div>
+                <div class="featured-side-body">
+                  <p class="card-kicker">
+                    <span class="tabular">Plate 06</span>
+                    <span class="sep" aria-hidden="true">·</span>
+                    <span>Monsoon Visitor</span>
+                  </p>
+                  <h3 class="card-title">Indian Pitta — <span class="telugu-name">నవరంగ</span></h3>
+                  <p class="card-desc">
+                    A nine-coloured jewel of damp deciduous leaf litter announced by its clear double
+                    whistle at dawn.
+                  </p>
+                </div>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Regional Rhythm & Birding Hotspots -->
+      <section class="section">
+        <div class="container rhythm-layout">
+          <div>
+            <p class="kicker">Field Notes <span class="sep" aria-hidden="true">·</span> Timing &amp; Light</p>
+            <h2 class="section-heading" style="margin-bottom:0.85rem;">When and where to watch</h2>
+            <p class="lead" style="font-size:0.98rem;">
+              Most Telangana birding peaks in the first two hours after sunrise—roughly 06:00 to
+              08:30—when cool air keeps insects low over water and rocky scrub. Post-monsoon mornings
+              from October through February bring the richest mix of residents and winter migrants.
+            </p>
+            <div style="margin-top:1.5rem;">
+              <a href="about.html#hotspots" class="btn btn-secondary">Read hotspot table</a>
+            </div>
+          </div>
+
+          <ul class="hotspot-list">
+            <li class="hotspot-row">
+              <span class="hotspot-name">Ameenpur Lake</span>
+              <span class="hotspot-detail">Storks, pelicans, stilts, open-water rafts</span>
+              <span class="hotspot-season tabular">Oct–Mar</span>
+            </li>
+            <li class="hotspot-row">
+              <span class="hotspot-name">KBR National Park</span>
+              <span class="hotspot-detail">Paradise flycatchers, pittas, peafowl</span>
+              <span class="hotspot-season tabular">Year-round</span>
+            </li>
+            <li class="hotspot-row">
+              <span class="hotspot-name">Manjeera Sanctuary</span>
+              <span class="hotspot-detail">Riverine islands, breeding painted storks</span>
+              <span class="hotspot-season tabular">Nov–Feb</span>
+            </li>
+            <li class="hotspot-row">
+              <span class="hotspot-name">Pocharam Sanctuary</span>
+              <span class="hotspot-detail">Spot-billed pelicans, wooded bund trails</span>
+              <span class="hotspot-season tabular">Dec–Feb</span>
+            </li>
+            <li class="hotspot-row">
+              <span class="hotspot-name">Ananthagiri Hills</span>
+              <span class="hotspot-detail">Indian rollers, scrub singers, forest edges</span>
+              <span class="hotspot-season tabular">Jul–Feb</span>
+            </li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-top">
+          <span class="footer-brand">Birds of Telangana</span>
+          <nav class="footer-links" aria-label="Footer">
+            <a href="index.html">Home</a>
+            <a href="species.html">Species</a>
+            <a href="quiz.html">Field Quiz</a>
+            <a href="about.html">About</a>
+          </nav>
+        </div>
+        <div class="footer-credit-band">
+          <span class="footer-credit-item">CMR School, Kundapally</span>
+          <span class="footer-credit-sep" aria-hidden="true">·</span>
+          <span class="footer-credit-item"><a href="https://oroindia.com" target="_blank" rel="noopener noreferrer">Powered by Oroindia.com</a></span>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
